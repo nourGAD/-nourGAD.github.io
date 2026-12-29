@@ -1,8 +1,8 @@
 {
-  "latest": "2.1.0",
+  "latest": "2.2.0",
   "min": "1.0.0",
   "notes": {
-    "en": "New: job search in the Gulf, Egypt, Europe and remote, plus interview prep, emails, reminders and a fixed Arabic CV.",
-    "ar": "جديد: البحث عن وظايف في الخليج ومصر وأوروبا وعن بُعد، وتحضير للمقابلة وإيميلات وتذكيرات، وإصلاح الـ CV العربي."
+    "en": "Open jobs from Qetaatak straight into CV Match, saved job searches with new-job badges, and App Store links on iPhone.",
+    "ar": "افتح الوظايف من قطعتك في CV Match على طول، واحفظ عمليات البحث وشوف الوظايف الجديدة، ولينكات الـ App Store على الآيفون."
   }
 }

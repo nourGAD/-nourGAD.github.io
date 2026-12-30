@@ -1,8 +1,8 @@
 {
-  "latest": "2.2.0",
+  "latest": "2.3.0",
   "min": "1.0.0",
   "notes": {
-    "en": "Open jobs from Qetaatak straight into CV Match, saved job searches with new-job badges, and App Store links on iPhone.",
-    "ar": "افتح الوظايف من قطعتك في CV Match على طول، واحفظ عمليات البحث وشوف الوظايف الجديدة، ولينكات الـ App Store على الآيفون."
+    "en": "AI (beta): improve your summary, bullets and cover letter, and translate your CV. Qetaatak hiring posts in job search, new-job alerts, an easier Home and a guide to every feature.",
+    "ar": "ذكاء اصطناعي (تجريبي): حسّن الملخص والنقاط وخطاب التقديم، وترجم الـ CV. وظايف قطعتك في البحث، تنبيهات بالوظايف الجديدة، شاشة رئيسية أسهل ودليل لكل المزايا."
   }
 }

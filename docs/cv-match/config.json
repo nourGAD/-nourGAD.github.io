@@ -1,0 +1,214 @@
+{
+  "_help": {
+    "ar": [
+      "الملف ده بيتحكم في محتوى CV Match من غير بيلد. أي تعديل بيظهر للناس خلال ساعة تقريبًا.",
+      "contact: رقم الواتساب (أرقام بس من غير +) والإيميل.",
+      "social: صفحات التواصل. حط اللينك (لازم يبدأ بـ https://) أو سيبه فاضي عشان الزرار يختفي. المتاح: facebook, instagram, tiktok, youtube, linkedin, x, telegram, whatsappChannel, threads, snapchat.",
+      "flags: true = شغال، false = مقفول. ai يقفل كل زراير الذكاء الاصطناعي (لو الكوتة خلصت مثلًا). qetaatakApply و whatsappApply لزراير التقديم.",
+      "seasons: المناسبات. start و end بالشكل YYYY-MM-DD (اليومين داخلين). title و body بالعربي والإنجليزي. bg لون الخلفية، fg لون العنوان والزرار، sub لون الكلام. deco الإيموجي اللي فوق. cta زرار اختياري: route صفحة جوه التطبيق (مثلًا /jobs أو /mock-interview أو /quick-cv) أو url لينك https.",
+      "banners: إعلانات/تنبيهات عادية بنفس شكل المناسبات: id لازم يكون جديد لكل إعلان، start و end، title و body، emoji، bg و fg، cta، و platform (all أو android أو ios) و minVersion (أقل نسخة تشوفه). dismissible: false يخليه ميتقفلش.",
+      "لو الملف فيه غلطة في الكتابة، التطبيق بيكمّل بالنسخة اللي جواه ومش بيقع."
+    ]
+  },
+  "version": 1,
+  "contact": {
+    "whatsapp": "201040056434",
+    "email": "nour0gad@gmail.com",
+    "website": "https://qetaatak.com/cv"
+  },
+  "social": [
+    {
+      "id": "facebook",
+      "url": "https://www.facebook.com/Qetaatak/"
+    },
+    {
+      "id": "instagram",
+      "url": "https://www.instagram.com/qetaatak/"
+    },
+    {
+      "id": "tiktok",
+      "url": "https://www.tiktok.com/@qetaatak"
+    },
+    {
+      "id": "youtube",
+      "url": "https://youtube.com/@qatatak"
+    },
+    {
+      "id": "linkedin",
+      "url": ""
+    },
+    {
+      "id": "x",
+      "url": ""
+    },
+    {
+      "id": "telegram",
+      "url": ""
+    },
+    {
+      "id": "whatsappChannel",
+      "url": ""
+    }
+  ],
+  "flags": {
+    "ai": true,
+    "qetaatakApply": true,
+    "whatsappApply": true
+  },
+  "seasons": [
+    {
+      "id": "newyear-2027",
+      "start": "2026-12-30",
+      "end": "2027-01-03",
+      "emoji": "🎉",
+      "deco": "🎆 ✨ 🎉 ✨ 🎆",
+      "bg": "#1E1B4B",
+      "fg": "#FDE68A",
+      "sub": "#C7D2FE",
+      "title": {
+        "en": "Happy New Year 2027!",
+        "ar": "سنة سعيدة 2027! 🎉"
+      },
+      "body": {
+        "en": "New year, new job. Start 2027 with a fresh CV tailored to the jobs you want.",
+        "ar": "سنة جديدة وشغلانة جديدة. ابدأ 2027 بـ CV جديد مظبوط على الوظايف اللي نفسك فيها."
+      },
+      "cta": {
+        "label": {
+          "en": "Find jobs",
+          "ar": "دوّر على وظايف"
+        },
+        "route": "/jobs"
+      }
+    },
+    {
+      "id": "coptic-christmas-2027",
+      "start": "2027-01-06",
+      "end": "2027-01-08",
+      "emoji": "🎄",
+      "deco": "🎄 ⭐ 🔔 ⭐ 🎄",
+      "bg": "#14532D",
+      "fg": "#FEF3C7",
+      "sub": "#BBF7D0",
+      "title": {
+        "en": "Merry Christmas!",
+        "ar": "عيد ميلاد مجيد 🎄"
+      },
+      "body": {
+        "en": "Wishing you and your family a happy Christmas.",
+        "ar": "كل سنة وانت طيب وعيلتك بخير وسلام."
+      }
+    },
+    {
+      "id": "ramadan-2027",
+      "start": "2027-02-07",
+      "end": "2027-03-08",
+      "emoji": "🌙",
+      "deco": "🌙 🏮 ⭐ 🏮 🌙",
+      "bg": "#1E3A5F",
+      "fg": "#FDE68A",
+      "sub": "#BFDBFE",
+      "title": {
+        "en": "Ramadan Kareem",
+        "ar": "رمضان كريم 🌙"
+      },
+      "body": {
+        "en": "Many companies hire right after Eid. Get your CV ready now and practise with a mock interview.",
+        "ar": "شركات كتير بتعيّن بعد العيد على طول. جهّز الـ CV من دلوقتي واتمرّن بإنترفيو تجريبي."
+      },
+      "cta": {
+        "label": {
+          "en": "Mock interview",
+          "ar": "إنترفيو تجريبي"
+        },
+        "route": "/mock-interview"
+      }
+    },
+    {
+      "id": "eid-fitr-2027",
+      "start": "2027-03-09",
+      "end": "2027-03-12",
+      "emoji": "🎈",
+      "deco": "🎈 🌙 🍪 🌙 🎈",
+      "bg": "#7C2D12",
+      "fg": "#FEF3C7",
+      "sub": "#FED7AA",
+      "title": {
+        "en": "Eid Mubarak!",
+        "ar": "عيد فطر سعيد 🎈"
+      },
+      "body": {
+        "en": "Eid Mubarak to you and your family. After Eid, hiring picks up — your saved searches will tell you about new jobs.",
+        "ar": "كل سنة وانت طيب. بعد العيد التعيينات بتزيد — احفظ بحثك وهنقولك على الوظايف الجديدة."
+      },
+      "cta": {
+        "label": {
+          "en": "Save a job search",
+          "ar": "احفظ بحث"
+        },
+        "route": "/jobs"
+      }
+    },
+    {
+      "id": "eid-adha-2027",
+      "start": "2027-05-15",
+      "end": "2027-05-19",
+      "emoji": "🐑",
+      "deco": "🐑 🕋 🌙 🕋 🐑",
+      "bg": "#0F766E",
+      "fg": "#FEF9C3",
+      "sub": "#CCFBF1",
+      "title": {
+        "en": "Eid al-Adha Mubarak!",
+        "ar": "عيد أضحى مبارك 🐑"
+      },
+      "body": {
+        "en": "Wishing you a blessed Eid with your loved ones.",
+        "ar": "كل سنة وانت طيب، وعيد مبارك عليك وعلى حبايبك."
+      }
+    },
+    {
+      "id": "christmas-2027",
+      "start": "2027-12-23",
+      "end": "2027-12-26",
+      "emoji": "🎄",
+      "deco": "🎄 🎁 ⭐ 🎁 🎄",
+      "bg": "#7F1D1D",
+      "fg": "#FEF3C7",
+      "sub": "#FECACA",
+      "title": {
+        "en": "Merry Christmas!",
+        "ar": "ميري كريسماس 🎄"
+      },
+      "body": {
+        "en": "Season's greetings from CV Match!",
+        "ar": "كل سنة وانت طيب من CV Match!"
+      }
+    }
+  ],
+  "banners": [],
+  "_bannerExample": {
+    "id": "example-offer-1",
+    "start": "2027-01-10",
+    "end": "2027-01-20",
+    "emoji": "🚀",
+    "bg": "#DBEAFE",
+    "fg": "#1E3A8A",
+    "title": {
+      "en": "New: apply on WhatsApp",
+      "ar": "جديد: قدّم بواتساب"
+    },
+    "body": {
+      "en": "Find the number in the ad and apply in one tap.",
+      "ar": "التطبيق بيلاقي الرقم في الإعلان وتقدّم بضغطة."
+    },
+    "cta": {
+      "label": {
+        "en": "Try it",
+        "ar": "جرّب"
+      },
+      "route": "/jobs"
+    },
+    "platform": "all"
+  }
+}
